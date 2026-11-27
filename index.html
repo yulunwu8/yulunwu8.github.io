@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -8,30 +8,13 @@
 <meta name="generator" content="pandoc" />
 <meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
 
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 
 
 
-<title>Yulun Wu</title>
+<title>Yulun Wu | Environmental Remote Sensing</title>
 
 <script src="index_files/header-attrs-2.25/header-attrs.js"></script>
-<script src="index_files/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="index_files/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
-<script src="index_files/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="index_files/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="index_files/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
-<script src="index_files/navigation-1.1/tabsets.js"></script>
-<link href="index_files/highlightjs-9.12.0/default.css" rel="stylesheet" />
-<script src="index_files/highlightjs-9.12.0/highlight.js"></script>
 
 <style type="text/css">
   code{white-space: pre-wrap;}
@@ -40,109 +23,15 @@
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   ul.task-list{list-style: none;}
-    </style>
-
-<style type="text/css">code{white-space: pre;}</style>
-<script type="text/javascript">
-if (window.hljs) {
-  hljs.configure({languages: []});
-  hljs.initHighlightingOnLoad();
-  if (document.readyState && document.readyState === "complete") {
-    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
-  }
-}
-</script>
+      .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 
 
 
 
 
 
-<link rel="stylesheet" href="github.css" type="text/css" />
 
-
-
-<style type = "text/css">
-.main-container {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-img {
-  max-width:100%;
-}
-.tabbed-pane {
-  padding-top: 12px;
-}
-.html-widget {
-  margin-bottom: 20px;
-}
-button.code-folding-btn:focus {
-  outline: none;
-}
-summary {
-  display: list-item;
-}
-details > summary > p:only-child {
-  display: inline;
-}
-pre code {
-  padding: 0;
-}
-</style>
-
-
-
-<!-- tabsets -->
-
-<style type="text/css">
-.tabset-dropdown > .nav-tabs {
-  display: inline-table;
-  max-height: 500px;
-  min-height: 44px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-}
-
-.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "\e259";
-  font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "\e258";
-  font-family: 'Glyphicons Halflings';
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs > li.active {
-  display: block;
-}
-
-.tabset-dropdown > .nav-tabs > li > a,
-.tabset-dropdown > .nav-tabs > li > a:focus,
-.tabset-dropdown > .nav-tabs > li > a:hover {
-  border: none;
-  display: inline-block;
-  border-radius: 4px;
-  background-color: transparent;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
-  display: block;
-  float: none;
-}
-
-.tabset-dropdown > .nav-tabs > li {
-  display: none;
-}
-</style>
-
-<!-- code folding -->
 
 
 
@@ -152,166 +41,135 @@ pre code {
 <body>
 
 
-<div class="container-fluid main-container">
 
 
 
 
-<div id="header">
 
-
-
-<h1 class="title toc-ignore">Yulun Wu</h1>
-
-</div>
-
-
-<style type="text/css">
-.main-container {
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8faf9; color: #202728; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 850px; margin: 24px auto; padding: clamp(18px, 4vw, 36px); border: 1px solid #dce2df; border-radius: 16px; background: white; }
+h1, h2, h3, p, figure { margin: 0; }
+h1 { font-size: 1.75rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-bottom: 16px; }
+h3 { font-size: 1.05rem; }
+a { color: #176495; text-underline-offset: 3px; }
+a:hover { color: #093d60; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(76px, 15vw, 112px); gap: 18px; align-items: start; }
+.portrait { width: 100%; height: auto; border-radius: 10px; }
+.specialty { color: #176495; font-size: 1.1rem; margin: 8px 0 3px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 9px; }
+.intro { margin-top: 16px; }
+section, footer { border-top: 1px solid #dce2df; margin-top: 24px; padding-top: 20px; }
+.topic { display: grid; grid-template-columns: clamp(72px, 16vw, 120px) 1fr; gap: 16px; align-items: center; }
+.topic + .topic { padding-top: 16px; margin-top: 16px; }
+.topic p { margin-top: 4px; }
+.thumb { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 9px; }
+.diagram-detail { display: block; overflow: hidden; border-radius: 9px; box-shadow: 0 0 0 1px #e0e5e4; }
+.diagram-detail img { object-fit: contain; }
+.image-credit { font-size: .75rem; margin-top: 3px; }
+#fieldwork figure + figure { margin-top: 24px; }
+.photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.photos img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; }
+figcaption, footer { font-size: .9rem; color: #515d61; }
+figcaption { margin-top: 8px; }
+@media (max-width: 520px) {
+  main { margin: 0; border: 0; border-radius: 0; }
+  .photos { grid-template-columns: 1fr; }
+  .topic { gap: 12px; }
 }
 </style>
-<p><a href="#intro">Intro</a> <b>|</b> <a href="#links">Links</a>
-<b>|</b> <a href="#study">Research</a> <b>|</b>
-<a href="#field">Fieldwork</a> <b>|</b> <a href="#hobby">Hobbies</a>
-<b>|</b> <a href="#contact">Contact</a></p>
-<p><em>Website is not up to date – please see CV for recent
-updates.</em></p>
-<p id="intro">
-</p>
-<div id="intro" class="section level2">
-<h2>Intro</h2>
-<p>Hi! I’m a recent graduate of the
-<a href="https://shallowwaterlab.com/" target="_blank">Shallow Water
-Earth Observation Lab</a> at the University of Ottawa, where I studied
-atmospheric correction for satellite-based aquatic remote sensing over
-coastal and inland waters. My current goals are to deepen my
-understanding of radiative transfer in ocean-atmosphere systems and
-collect more <em>in situ</em> radiometric and water-quality data in
-lakes and rivers across Ontario and British Columbia, Canada.</p>
-<p id="links">
-</p>
+<main>
+<header>
+<div class="profile">
+<div>
+<h1>Yulun Wu, Ph.D.</h1>
+<p class="specialty">Environmental Remote Sensing &amp; Radiative Transfer</p>
+<p>Postdoctoral Researcher, Department of Physics, University of Toronto</p>
+<nav class="links" aria-label="Professional links">
+<a href="CV_YulunWu.pdf" target="_blank" rel="noopener">CV</a>
+<a href="https://github.com/yulunwu8" target="_blank" rel="noopener">GitHub</a>
+<a href="https://scholar.google.com/citations?user=9DBvjg8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+</nav>
 </div>
-<div id="links" class="section level2">
-<h2>Links</h2>
-<p><a href="https://scholar.google.com/citations?user=9DBvjg8AAAAJ&hl=en" target="_blank">Google
-Scholar</a>,
-<a href="https://www.linkedin.com/in/yulwu/" target="_blank">LinkedIn</a>,
-<a href="CV_YulunWu.pdf" target="_blank">CV (July 2026) </a> <br></p>
-<p id="study">
-</p>
+<img class="portrait" src="images/ONS.jpeg" width="402" height="521" alt="Yulun Wu">
 </div>
-<div id="modelling-and-correcting-for-the-adjacency-effect"
-class="section level2">
-<h2>Modelling and correcting for the adjacency effect</h2>
-<p><a href="Wu_Yulun_2025_thesis.pdf" target="_blank">My PhD thesis </a>
-focused on the adjacency effect and how it affects water’s
-top-of-atmosphere radiance. The adjacency effect describes the
-contribution of land towards water’s colour seen from space, and I
-address this with a 3D Monte Carlo radiative transfer code that I
-developed. This work substantially improved satellite-based retrieval of
-water-leaving reflectance in nearshore environments (Wu et al.,
-2024).</p>
-<p><img src="images/MC.jpeg"
-width="400" 
-height=auto></p>
-<p style="font-size:13px">
-Figure 1. A photon interacting with a triangulated surface in T-Mart.
-The photon travels from the blue end to the red end of the vertical
-line, colliding with the triangulated pixel below. The green line
-represents the surface normal of the triangle. The orange line is the
-sampled direction of the photon’s next movement.
-</p>
-<p><a href="https://github.com/yulunwu8/tmart" target="_blank">
-Code</a>, <a href="https://tmart-rtm.github.io" target="_blank">
-Documentation</a></p>
-<p id="field">
-</p>
-</div>
-<div id="fieldwork" class="section level2">
-<h2>Fieldwork</h2>
-<div class="clearfix">
-<div class="img-container">
-<img src="images/SBA1.jpeg" style="width:100%">
-</div>
-<div class="img-container">
-<img src="images/SBA3.jpg" style="width:100%">
+<p class="intro">I use radiative transfer models and field measurements to understand what satellites see when they observe water. I am now extending this research to satellite observations of aerosols.</p>
+</header>
+
+<section id="research" aria-labelledby="research-heading">
+<h2 id="research-heading">Research</h2>
+<div class="topic">
+<a class="diagram-detail" href="images/MC.jpeg" target="_blank" rel="noopener" aria-label="View the full T-Mart photon path diagram"><img class="thumb" src="images/MC.jpeg" alt="A simulated photon meeting a triangulated surface in T-Mart"></a>
+<div>
+<h3>3D radiative transfer and Earth observation</h3>
+<p>I developed T-Mart, a 3D radiative transfer model, to improve satellite observations of nearshore waters across different satellite sensors by correcting for the influence of light reflected from surrounding land.</p>
+<div class="links"><a href="https://github.com/yulunwu8/tmart" target="_blank" rel="noopener">T-Mart code</a> <a href="https://tmart-rtm.github.io" target="_blank" rel="noopener">Documentation</a> <a href="https://tmart-rtm.github.io/publications.html#studies-using-t-mart" target="_blank" rel="noopener">Studies using T-Mart</a> <a href="Wu_Yulun_2025_thesis.pdf" target="_blank" rel="noopener">PhD thesis</a></div>
 </div>
 </div>
-<p style="font-size:13px">
-Figure 2. Measuring water remote-sensing reflectance using a two-channel
-spectrometer and water-quality parameters using an EXO3 sonde in the
-South Nation River, Ottawa, Ontario.
-</p>
-<p id="hobby">
-</p>
+<div class="topic">
+<img class="thumb" src="images/coast.jpeg" alt="Aerial view of nearshore waters along a coastline">
+<div>
+<h3>Aquatic ecosystems and water quality</h3>
+<p>Advancing satellite-based monitoring of water quality in rivers, lakes and coastal environments, including waters influenced by urbanization and agricultural activities.</p>
 </div>
-<div id="hobbies" class="section level2">
-<h2>Hobbies</h2>
-<p>I love playing basketball and reading science fiction in my free
-time.</p>
-<p id="contact">
-</p>
 </div>
-<div id="contact" class="section level2">
-<h2>Contact</h2>
-<p>Email: yulun.wu [at] uottawa.ca | yulunwu8 [at] gmail.com</p>
-<div style="width:200px; display:none;">
-<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=np6FxQUWJIpJ7jwaHgXooAUJLGP4rhnMR1HlOysF_B4&cl=ffffff&w=a"></script>
+<div class="topic">
+<figure>
+<img class="thumb" src="images/HAWC.jpeg" alt="Illustration of satellites orbiting Earth">
+<figcaption class="image-credit">Credit: the CSA</figcaption>
+</figure>
+<div>
+<h3>Atmospheric remote sensing</h3>
+<p>Modelling how air moves through the stratosphere to support validation of aerosol measurements in preparation for the High-altitude Aerosols, Water vapour and Clouds (HAWC) satellite mission.</p>
 </div>
-<p><img src="images/lab.png"
-width="400" 
-height=auto></p>
-<p><a href="https://shallowwaterlab.com/" target="_blank">Shallow Water
-Earth Observation Lab</a></p>
+</div>
+</section>
+
+<section id="fieldwork" aria-labelledby="fieldwork-heading">
+<h2 id="fieldwork-heading">Fieldwork</h2>
+<figure>
+<div class="photos">
+<img src="images/montreal1.jpeg" loading="lazy" alt="Fieldwork on the St. Lawrence River in Montreal">
+<img src="images/montreal2.jpeg" loading="lazy" alt="St. Lawrence River during the smartHarbour field campaign">
+</div>
+<figcaption><strong>St. Lawrence River, Montreal, Quebec (2024).</strong> Validating satellite estimates of water reflectance, water constituents, and depth to support environmental monitoring during construction of the Port of Montreal’s new terminal at Contrecœur, through WSP Canada’s smartHarbour project.</figcaption>
+</figure>
+<figure>
+<div class="photos">
+<img src="images/SBA1.jpeg" alt="Fieldwork on the South Nation River in Ontario">
+<img src="images/SBA3.jpg" alt="Water monitoring on the South Nation River">
+</div>
+<figcaption><strong>South Nation River and Ottawa River, Ontario (2023).</strong> Measuring water reflectance and water constituents using a two-channel spectrometer and an EXO3 sonde to validate satellite observations of the two agriculturally influenced rivers, with Agriculture and Agri-Food Canada.</figcaption>
+</figure>
+<figure>
+<div class="photos">
+<img src="images/sidney1.jpeg" loading="lazy" alt="Field crew walking along the Sidney Island shoreline">
+<img src="images/sidney2.jpeg" loading="lazy" alt="Exposed tidal flats on Sidney Island">
+</div>
+<figcaption><strong>Sidney Island, Gulf Islands National Park Reserve, British Columbia (2022).</strong> Validating aerial and satellite maps of salt marshes and eelgrass beds as part of a broader project to quantify coastal carbon storage and fluxes, with Parks Canada.</figcaption>
+</figure>
+<figure>
+<div class="photos">
+<img src="images/waskaganish1.jpeg" loading="lazy" alt="View from a field boat on the water near Waskaganish">
+<img src="images/waskaganish2.jpeg" loading="lazy" alt="River and shoreline seen from the boat near Waskaganish">
+</div>
+<figcaption><strong>Waskaganish, James Bay, Quebec (2021).</strong> Mapping water depth and riverbed sediment sizes to support modelling of walleye habitat in the Cree community of Waskaganish, with Fluvial Systems Research Inc.</figcaption>
+</figure>
+</section>
+
+<footer id="contact"><a href="mailto:yul.wu@utoronto.ca" target="_blank" rel="noopener">yul.wu@utoronto.ca</a> · <a href="https://www.linkedin.com/in/yulwu/" target="_blank" rel="noopener">LinkedIn</a></footer>
+</main>
+<div hidden="">
+<script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=np6FxQUWJIpJ7jwaHgXooAUJLGP4rhnMR1HlOysF_B4&amp;cl=ffffff&amp;w=a"></script>
 </div>
 
 
-
-
-</div>
-
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
-
-<!-- tabsets -->
-
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-
-$(document).ready(function () {
-  $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open');
-  });
-});
-</script>
 
 <!-- code folding -->
 
 
-<!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
 
 </body>
 </html>
