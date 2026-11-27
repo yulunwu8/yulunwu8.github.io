@@ -66,8 +66,7 @@ section, footer { border-top: 1px solid #dce2df; margin-top: 24px; padding-top: 
 .topic + .topic { padding-top: 16px; margin-top: 16px; }
 .topic p { margin-top: 4px; }
 .thumb { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 9px; }
-.diagram-detail { display: block; overflow: hidden; border-radius: 9px; box-shadow: 0 0 0 1px #e0e5e4; }
-.diagram-detail img { object-fit: contain; }
+.diagram-detail { object-fit: contain; box-shadow: 0 0 0 1px #e0e5e4; }
 .image-credit { font-size: .75rem; margin-top: 3px; }
 #fieldwork figure + figure { margin-top: 24px; }
 .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -101,7 +100,7 @@ figcaption { margin-top: 8px; }
 <section id="research" aria-labelledby="research-heading">
 <h2 id="research-heading">Research</h2>
 <div class="topic">
-<a class="diagram-detail" href="images/MC.jpeg" target="_blank" rel="noopener" aria-label="View the full T-Mart photon path diagram"><img class="thumb" src="images/MC.jpeg" alt="A simulated photon meeting a triangulated surface in T-Mart"></a>
+<img class="thumb diagram-detail" src="images/MC.jpeg" alt="A simulated photon meeting a triangulated surface in T-Mart">
 <div>
 <h3>3D radiative transfer and Earth observation</h3>
 <p>I developed T-Mart, a 3D radiative transfer model, to improve satellite observations of nearshore waters across different satellite sensors by correcting for the influence of light reflected from surrounding land.</p>
